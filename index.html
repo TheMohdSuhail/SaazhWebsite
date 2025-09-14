@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saanzh | Contemporary Indian Clothing</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header__left">
+      <a href="index.html" class="header__logo">Saanzh</a>
+    </div>
+    <nav class="header__nav" aria-label="Primary navigation">
+      <ul>
+        <li class="nav__item nav__item--dropdown">
+          <a href="collections.html?category=men">Men</a>
+          <!-- Mega menu for Men (sample links) -->
+          <div class="mega-menu">
+            <div>
+              <h4>Men</h4>
+              <a href="collections.html?category=men&sub=kurta">Kurtas</a>
+              <a href="collections.html?category=men&sub=shirts">Shirts</a>
+              <a href="collections.html?category=men&sub=bottoms">Bottoms</a>
+              <a href="collections.html?category=men&sub=accessories">Accessories</a>
+            </div>
+            <div>
+              <h4>Occasion</h4>
+              <a href="collections.html?category=men&sub=casual">Casual</a>
+              <a href="collections.html?category=men&sub=formal">Formal</a>
+              <a href="collections.html?category=men&sub=festive">Festive</a>
+            </div>
+            <div>
+              <h4>Fabric</h4>
+              <a href="#">Cotton</a>
+              <a href="#">Linen</a>
+              <a href="#">Silk</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav__item nav__item--dropdown">
+          <a href="collections.html?category=women">Women</a>
+          <div class="mega-menu">
+            <div>
+              <h4>Women</h4>
+              <a href="collections.html?category=women&sub=saree">Sarees</a>
+              <a href="collections.html?category=women&sub=kurta">Kurtas</a>
+              <a href="collections.html?category=women&sub=lehenga">Lehengas</a>
+              <a href="collections.html?category=women&sub=accessories">Accessories</a>
+            </div>
+            <div>
+              <h4>Occasion</h4>
+              <a href="collections.html?category=women&sub=casual">Casual</a>
+              <a href="collections.html?category=women&sub=formal">Formal</a>
+              <a href="collections.html?category=women&sub=festive">Festive</a>
+            </div>
+            <div>
+              <h4>Fabric</h4>
+              <a href="#">Cotton</a>
+              <a href="#">Linen</a>
+              <a href="#">Silk</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav__item nav__item--dropdown">
+          <a href="collections.html?category=kids">Kids</a>
+          <div class="mega-menu">
+            <div>
+              <h4>Kids</h4>
+              <a href="#">Boys</a>
+              <a href="#">Girls</a>
+              <a href="#">Ethnic Sets</a>
+            </div>
+            <div>
+              <h4>Occasion</h4>
+              <a href="#">Casual</a>
+              <a href="#">Festive</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav__item">
+          <a href="collections.html?category=new">New</a>
+        </li>
+        <li class="nav__item">
+          <a href="collections.html?category=sale">Sale</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="header__actions">
+      <!-- Search bar -->
+      <div class="header__search" role="search">
+        <input type="text" aria-label="Search for products" placeholder="Search products...">
+        <!-- Search icon -->
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="search-icon"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <ul class="search-suggestions" role="listbox"></ul>
+      </div>
+      <!-- Wishlist Icon -->
+      <a href="#" class="icon-button" aria-label="Wishlist">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C12 21 3 13.5 3 7.5C3 4.5 5.5 3 8 3C10.02 3 12 5 12 5C12 5 13.98 3 16 3C18.5 3 21 4.5 21 7.5C21 13.5 12 21 12 21Z"></path></svg>
+      </a>
+      <!-- Cart Icon -->
+      <a href="cart.html" class="icon-button" aria-label="Shopping cart">
+        <svg aria-hidden="true" class="icon-cart" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h2l.4 2M7 13h14l-1.5 6H7l1.5-6zm2.5-10l.65 3h5.7l1.65-3H9.5z"></path><circle cx="10.5" cy="21" r="1"></circle><circle cx="17.5" cy="21" r="1"></circle></svg>
+        <span class="badge">0</span>
+      </a>
+      <!-- User Icon -->
+      <a href="account.html" class="icon-button" aria-label="Account">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5z"></path><path d="M4.24 19c.7-2.8 3.58-5 7.76-5s7.06 2.2 7.76 5"></path></svg>
+      </a>
+    </div>
+    <!-- Mobile nav toggle -->
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section class="hero">
+      <img src="assets/banner-1.jpg" alt="Model wearing contemporary Indian clothing" class="hero__image">
+      <div class="hero__content">
+        <h1 class="hero__title">Elevate Your Everyday Style</h1>
+        <p class="hero__subtitle">Discover modern Indian fashion for every occasion.</p>
+        <a href="collections.html" class="btn btn--primary">Shop New Arrivals</a>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+      <div class="container">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="categories-grid">
+          <a href="collections.html?category=men" class="category-card">
+            <!-- Replace placeholder image with actual men's category image (3:4 aspect) -->
+            <img src="assets/placeholder-1.jpg" alt="Men's fashion collection">
+            <span>Men</span>
+          </a>
+          <a href="collections.html?category=women" class="category-card">
+            <!-- Replace placeholder image with actual women's category image (3:4 aspect) -->
+            <img src="assets/placeholder-2.jpg" alt="Women's fashion collection">
+            <span>Women</span>
+          </a>
+          <a href="collections.html?category=ethnic" class="category-card">
+            <!-- Replace placeholder image with actual ethnic wear image (3:4 aspect) -->
+            <img src="assets/placeholder-3.jpg" alt="Ethnic wear collection">
+            <span>Ethnic</span>
+          </a>
+          <a href="collections.html?category=accessories" class="category-card">
+            <!-- Replace placeholder image with actual accessories image (3:4 aspect) -->
+            <img src="assets/placeholder-4.jpg" alt="Accessories collection">
+            <span>Accessories</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured promotions carousel -->
+    <section class="carousel-section">
+      <div class="container">
+        <div class="carousel" aria-roledescription="carousel">
+          <div class="carousel__slides">
+            <div class="carousel__slide" style="background-image: url('assets/banner-2.jpg');">
+              <div class="carousel__content">
+                <h3>Festive Favourites</h3>
+                <p>Celebrate in style with our vibrant festive collection.</p>
+                <a href="collections.html?category=festive" class="btn btn--secondary">Explore</a>
+              </div>
+            </div>
+            <div class="carousel__slide" style="background-image: url('assets/banner-1.jpg');">
+              <div class="carousel__content">
+                <h3>New Arrivals</h3>
+                <p>Fresh designs crafted for your everyday comfort.</p>
+                <a href="collections.html?category=new" class="btn btn--secondary">Shop Now</a>
+              </div>
+            </div>
+            <div class="carousel__slide" style="background-image: url('assets/banner-2.jpg');">
+              <div class="carousel__content">
+                <h3>Seasonal Sale</h3>
+                <p>Grab your favourites at irresistible prices.</p>
+                <a href="collections.html?category=sale" class="btn btn--secondary">View Sale</a>
+              </div>
+            </div>
+          </div>
+          <button class="carousel__prev" aria-label="Previous slide">&#10094;</button>
+          <button class="carousel__next" aria-label="Next slide">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured products -->
+    <section class="featured-products">
+      <div class="container">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="product-grid">
+          <!-- Product card 1 -->
+          <div class="product-card" data-product-id="1">
+            <div class="product-card__img-wrapper">
+              <!-- Primary image (3:4 aspect) -->
+              <img src="assets/placeholder-5.jpg" alt="Embroidered kurta" class="product-card__img product-card__img--primary">
+              <!-- Secondary image on hover -->
+              <img src="assets/placeholder-6.jpg" alt="Embroidered kurta alternate view" class="product-card__img product-card__img--secondary">
+              <button class="product-card__quick-view" aria-label="Quick view">Quick View</button>
+              <button class="product-card__add-cart" aria-label="Add to cart">Add</button>
+            </div>
+            <div class="product-card__info">
+              <h3><a href="product.html">Embroidered Kurta</a></h3>
+              <div class="rating" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+              <p class="price">₹1,499</p>
+            </div>
+          </div>
+          <!-- Product card 2 -->
+          <div class="product-card" data-product-id="2">
+            <div class="product-card__img-wrapper">
+              <img src="assets/placeholder-4.jpg" alt="Printed saree" class="product-card__img product-card__img--primary">
+              <img src="assets/placeholder-3.jpg" alt="Printed saree alternate view" class="product-card__img product-card__img--secondary">
+              <button class="product-card__quick-view" aria-label="Quick view">Quick View</button>
+              <button class="product-card__add-cart" aria-label="Add to cart">Add</button>
+            </div>
+            <div class="product-card__info">
+              <h3><a href="product.html">Printed Saree</a></h3>
+              <div class="rating" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="price">₹2,199</p>
+            </div>
+          </div>
+          <!-- Product card 3 -->
+          <div class="product-card" data-product-id="3">
+            <div class="product-card__img-wrapper">
+              <img src="assets/placeholder-2.jpg" alt="Kids ethnic set" class="product-card__img product-card__img--primary">
+              <img src="assets/placeholder-1.jpg" alt="Kids ethnic set alternate view" class="product-card__img product-card__img--secondary">
+              <button class="product-card__quick-view" aria-label="Quick view">Quick View</button>
+              <button class="product-card__add-cart" aria-label="Add to cart">Add</button>
+            </div>
+            <div class="product-card__info">
+              <h3><a href="product.html">Kids Ethnic Set</a></h3>
+              <div class="rating" aria-label="4.5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#189;</div>
+              <p class="price">₹1,299</p>
+            </div>
+          </div>
+          <!-- Product card 4 -->
+          <div class="product-card" data-product-id="4">
+            <div class="product-card__img-wrapper">
+              <img src="assets/placeholder-6.jpg" alt="Handcrafted bag" class="product-card__img product-card__img--primary">
+              <img src="assets/placeholder-5.jpg" alt="Handcrafted bag alternate view" class="product-card__img product-card__img--secondary">
+              <button class="product-card__quick-view" aria-label="Quick view">Quick View</button>
+              <button class="product-card__add-cart" aria-label="Add to cart">Add</button>
+            </div>
+            <div class="product-card__info">
+              <h3><a href="product.html">Handcrafted Bag</a></h3>
+              <div class="rating" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+              <p class="price">₹899</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand story / process section -->
+    <section class="process">
+      <div class="container">
+        <h2 class="section-title">How We Work</h2>
+        <div class="process-grid">
+          <div class="process-item">
+            <!-- Simple icon representing craftsmanship -->
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.24 4.24l-8.49 8.49a2 2 0 0 0-.49.86l-1.21 3.64a.5.5 0 0 1-.95 0l-1.21-3.64a2 2 0 0 0-.49-.86L3.76 4.24"></path><path d="M16 16l-4.5 4.5"></path><path d="M9.5 19.5L14 15"></path></svg>
+            <h4>Handcrafted</h4>
+            <p>Each garment is handcrafted by skilled artisans preserving traditional techniques.</p>
+          </div>
+          <div class="process-item">
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M3 16h18"></path><path d="M7 11v-4a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v4"></path></svg>
+            <h4>Sustainable</h4>
+            <p>We use eco‑friendly fabrics and processes to minimise our environmental footprint.</p>
+          </div>
+          <div class="process-item">
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="4 4 20 4 20 20 4 20 4 4"></polygon><path d="M9 9l6 6"></path><path d="M15 9l-6 6"></path></svg>
+            <h4>Quality First</h4>
+            <p>Our focus on quality ensures your clothes look great wash after wash.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram / lookbook strip -->
+    <section class="insta-strip">
+      <div class="container">
+        <h2 class="section-title">Inspiration From Our Community</h2>
+        <div class="insta-grid">
+          <!-- Replace with actual Instagram photos (1:1 aspect) -->
+          <img src="assets/placeholder-1.jpg" alt="Instagram look 1">
+          <img src="assets/placeholder-2.jpg" alt="Instagram look 2">
+          <img src="assets/placeholder-3.jpg" alt="Instagram look 3">
+          <img src="assets/placeholder-4.jpg" alt="Instagram look 4">
+          <img src="assets/placeholder-5.jpg" alt="Instagram look 5">
+          <img src="assets/placeholder-6.jpg" alt="Instagram look 6">
+        </div>
+        <p style="text-align:center; margin-top: var(--spacing-md);">
+          <a href="#" class="btn btn--secondary">Follow @saanzh</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About Us</h4>
+          <p>Saanzh celebrates Indian heritage through modern design. Our pieces are crafted with care and meant to be cherished.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <a href="#">Shipping & Returns</a>
+          <a href="#">FAQs</a>
+          <a href="#">Size Guide</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="collections.html?category=new">New Arrivals</a>
+          <a href="collections.html?category=women">Women</a>
+          <a href="collections.html?category=men">Men</a>
+          <a href="collections.html?category=sale">Sale</a>
+        </div>
+        <div class="footer-col">
+          <h4>Join Our Newsletter</h4>
+          <p>Be the first to know about new collections and exclusive offers.</p>
+          <form class="newsletter" onsubmit="return false;">
+            <input type="email" aria-label="Your email" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Saanzh. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

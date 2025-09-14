@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saanzh | Page Not Found</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header reuse -->
+  <header class="header">
+    <div class="header__left">
+      <a href="index.html" class="header__logo">Saanzh</a>
+    </div>
+    <nav class="header__nav" aria-label="Primary navigation">
+      <ul>
+        <li class="nav__item"><a href="collections.html?category=men">Men</a></li>
+        <li class="nav__item"><a href="collections.html?category=women">Women</a></li>
+        <li class="nav__item"><a href="collections.html?category=kids">Kids</a></li>
+        <li class="nav__item"><a href="collections.html?category=new">New</a></li>
+        <li class="nav__item"><a href="collections.html?category=sale">Sale</a></li>
+      </ul>
+    </nav>
+    <div class="header__actions">
+      <div class="header__search" role="search">
+        <input type="text" aria-label="Search for products" placeholder="Search products...">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <ul class="search-suggestions" role="listbox"></ul>
+      </div>
+      <a href="#" class="icon-button" aria-label="Wishlist">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C12 21 3 13.5 3 7.5C3 4.5 5.5 3 8 3C10.02 3 12 5 12 5C12 5 13.98 3 16 3C18.5 3 21 4.5 21 7.5C21 13.5 12 21 12 21Z"></path></svg>
+      </a>
+      <a href="cart.html" class="icon-button" aria-label="Shopping cart">
+        <svg aria-hidden="true" class="icon-cart" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h2l.4 2M7 13h14l-1.5 6H7l1.5-6zm2.5-10l.65 3h5.7l1.65-3H9.5z"></path><circle cx="10.5" cy="21" r="1"></circle><circle cx="17.5" cy="21" r="1"></circle></svg>
+        <span class="badge">0</span>
+      </a>
+      <a href="account.html" class="icon-button" aria-label="Account">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5z"></path><path d="M4.24 19c.7-2.8 3.58-5 7.76-5s7.06 2.2 7.76 5"></path></svg>
+      </a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+  </header>
+
+  <main>
+    <div class="not-found-page">
+      <h1>404</h1>
+      <p>Oops! The page you're looking for can't be found.</p>
+      <p>
+        <a href="index.html" class="btn btn--primary">Back to Home</a>
+      </p>
+    </div>
+  </main>
+
+  <!-- Footer reuse -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About Us</h4>
+          <p>Saanzh celebrates Indian heritage through modern design. Our pieces are crafted with care and meant to be cherished.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <a href="#">Shipping & Returns</a>
+          <a href="#">FAQs</a>
+          <a href="#">Size Guide</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="collections.html?category=new">New Arrivals</a>
+          <a href="collections.html?category=women">Women</a>
+          <a href="collections.html?category=men">Men</a>
+          <a href="collections.html?category=sale">Sale</a>
+        </div>
+        <div class="footer-col">
+          <h4>Join Our Newsletter</h4>
+          <p>Be the first to know about new collections and exclusive offers.</p>
+          <form class="newsletter" onsubmit="return false;">
+            <input type="email" aria-label="Your email" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Saanzh. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saanzh | Product Detail</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header reuse -->
+  <header class="header">
+    <div class="header__left">
+      <a href="index.html" class="header__logo">Saanzh</a>
+    </div>
+    <nav class="header__nav" aria-label="Primary navigation">
+      <ul>
+        <li class="nav__item nav__item--dropdown">
+          <a href="collections.html?category=men">Men</a>
+          <div class="mega-menu">
+            <div>
+              <h4>Men</h4>
+              <a href="collections.html?category=men&sub=kurta">Kurtas</a>
+              <a href="collections.html?category=men&sub=shirts">Shirts</a>
+              <a href="collections.html?category=men&sub=bottoms">Bottoms</a>
+              <a href="collections.html?category=men&sub=accessories">Accessories</a>
+            </div>
+            <div>
+              <h4>Occasion</h4>
+              <a href="collections.html?category=men&sub=casual">Casual</a>
+              <a href="collections.html?category=men&sub=formal">Formal</a>
+              <a href="collections.html?category=men&sub=festive">Festive</a>
+            </div>
+            <div>
+              <h4>Fabric</h4>
+              <a href="#">Cotton</a>
+              <a href="#">Linen</a>
+              <a href="#">Silk</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav__item nav__item--dropdown">
+          <a href="collections.html?category=women">Women</a>
+          <div class="mega-menu">
+            <div>
+              <h4>Women</h4>
+              <a href="collections.html?category=women&sub=saree">Sarees</a>
+              <a href="collections.html?category=women&sub=kurta">Kurtas</a>
+              <a href="collections.html?category=women&sub=lehenga">Lehengas</a>
+              <a href="collections.html?category=women&sub=accessories">Accessories</a>
+            </div>
+            <div>
+              <h4>Occasion</h4>
+              <a href="collections.html?category=women&sub=casual">Casual</a>
+              <a href="collections.html?category=women&sub=formal">Formal</a>
+              <a href="collections.html?category=women&sub=festive">Festive</a>
+            </div>
+            <div>
+              <h4>Fabric</h4>
+              <a href="#">Cotton</a>
+              <a href="#">Linen</a>
+              <a href="#">Silk</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav__item nav__item--dropdown">
+          <a href="collections.html?category=kids">Kids</a>
+          <div class="mega-menu">
+            <div>
+              <h4>Kids</h4>
+              <a href="#">Boys</a>
+              <a href="#">Girls</a>
+              <a href="#">Ethnic Sets</a>
+            </div>
+            <div>
+              <h4>Occasion</h4>
+              <a href="#">Casual</a>
+              <a href="#">Festive</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav__item"><a href="collections.html?category=new">New</a></li>
+        <li class="nav__item"><a href="collections.html?category=sale">Sale</a></li>
+      </ul>
+    </nav>
+    <div class="header__actions">
+      <div class="header__search" role="search">
+        <input type="text" aria-label="Search for products" placeholder="Search products...">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <ul class="search-suggestions" role="listbox"></ul>
+      </div>
+      <a href="#" class="icon-button" aria-label="Wishlist">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C12 21 3 13.5 3 7.5C3 4.5 5.5 3 8 3C10.02 3 12 5 12 5C12 5 13.98 3 16 3C18.5 3 21 4.5 21 7.5C21 13.5 12 21 12 21Z"></path></svg>
+      </a>
+      <a href="cart.html" class="icon-button" aria-label="Shopping cart">
+        <svg aria-hidden="true" class="icon-cart" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h2l.4 2M7 13h14l-1.5 6H7l1.5-6zm2.5-10l.65 3h5.7l1.65-3H9.5z"></path><circle cx="10.5" cy="21" r="1"></circle><circle cx="17.5" cy="21" r="1"></circle></svg>
+        <span class="badge">0</span>
+      </a>
+      <a href="account.html" class="icon-button" aria-label="Account">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5z"></path><path d="M4.24 19c.7-2.8 3.58-5 7.76-5s7.06 2.2 7.76 5"></path></svg>
+      </a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+    <div class="container" style="margin-top: var(--spacing-lg);">
+      <div class="product-page">
+        <!-- Product gallery -->
+        <div class="product-gallery">
+          <div class="product-gallery__main">
+            <!-- Primary image for product (3:4 aspect) -->
+            <img src="assets/placeholder-1.jpg" alt="Product image">
+          </div>
+          <div class="product-gallery__thumbs">
+            <!-- Thumbnails; clicking swaps main image -->
+            <img src="assets/placeholder-1.jpg" alt="Thumbnail 1" class="active">
+            <img src="assets/placeholder-2.jpg" alt="Thumbnail 2">
+            <img src="assets/placeholder-3.jpg" alt="Thumbnail 3">
+            <img src="assets/placeholder-4.jpg" alt="Thumbnail 4">
+          </div>
+        </div>
+        <!-- Product information -->
+        <div class="product-info">
+          <h1>Embroidered Kurta Set</h1>
+          <div class="product-price">₹1,499</div>
+          <p class="product-description">Elegant embroidered kurta set crafted with premium cotton blend fabric. Perfect for festive gatherings and casual outings.</p>
+          <!-- Size selector -->
+          <div class="selector-group">
+            <label for="size">Size</label>
+            <div class="sizes">
+              <input type="radio" name="size" id="size-s" checked><label for="size-s">S</label>
+              <input type="radio" name="size" id="size-m"><label for="size-m">M</label>
+              <input type="radio" name="size" id="size-l"><label for="size-l">L</label>
+              <input type="radio" name="size" id="size-xl"><label for="size-xl">XL</label>
+            </div>
+            <p style="margin-top: var(--spacing-xs); font-size:0.8rem;"><a href="#" class="size-chart-trigger">View size chart</a></p>
+          </div>
+          <!-- Colour selector -->
+          <div class="selector-group">
+            <label for="color">Colour</label>
+            <div class="colors">
+              <input type="radio" name="color" id="color-green" checked><label for="color-green" style="background-color: #1F4B3A; color: #fff;">Green</label>
+              <input type="radio" name="color" id="color-gold"><label for="color-gold" style="background-color: #F2C46A; color: #333;">Gold</label>
+              <input type="radio" name="color" id="color-black"><label for="color-black" style="background-color: #111827; color: #fff;">Black</label>
+            </div>
+          </div>
+          <!-- Quantity selector -->
+          <div class="quantity-selector">
+            <button type="button" aria-label="Decrease quantity">–</button>
+            <input type="number" value="1" min="1" aria-label="Quantity">
+            <button type="button" aria-label="Increase quantity">+</button>
+          </div>
+          <!-- Actions -->
+          <div class="actions">
+            <button class="btn btn--primary add-to-cart-btn">Add to Cart</button>
+            <button class="btn btn--secondary">Add to Wishlist</button>
+          </div>
+          <!-- Tabbed content -->
+          <div class="product-tabs">
+            <div class="tab-buttons">
+              <button class="active" data-tab="description">Description</button>
+              <button data-tab="details">Details</button>
+              <button data-tab="reviews">Reviews</button>
+              <button data-tab="shipping">Shipping & Returns</button>
+            </div>
+            <div class="tab-content active" id="description">
+              <p>Our embroidered kurta set is made with soft fabrics to keep you comfortable all day. Intricate motifs celebrate cultural heritage while modern cuts ensure a flattering fit.</p>
+            </div>
+            <div class="tab-content" id="details">
+              <ul style="padding-left: 1rem; list-style: disc;">
+                <li>Fabric: Cotton blend</li>
+                <li>Fit: Regular</li>
+                <li>Includes kurta and churidar</li>
+                <li>Hand wash recommended</li>
+              </ul>
+            </div>
+            <div class="tab-content" id="reviews">
+              <p>Customer reviews will appear here.</p>
+            </div>
+            <div class="tab-content" id="shipping">
+              <p>Ships in 3–5 business days. Easy returns within 15 days of delivery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Related products -->
+      <section class="related-products">
+        <h3>You may also like</h3>
+        <div class="related-slider">
+          <div class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="assets/placeholder-2.jpg" alt="Related product 1" class="product-card__img product-card__img--primary">
+              <img src="assets/placeholder-3.jpg" alt="Related product 1 alternate" class="product-card__img product-card__img--secondary">
+              <button class="product-card__quick-view" aria-label="Quick view">Quick View</button>
+              <button class="product-card__add-cart" aria-label="Add to cart">Add</button>
+            </div>
+            <div class="product-card__info">
+              <h3><a href="product.html">Floral Kurta</a></h3>
+              <div class="rating">&#9733;&#9733;&#9733;&#9734;&#9734;</div>
+              <p class="price">₹1,199</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="assets/placeholder-3.jpg" alt="Related product 2" class="product-card__img product-card__img--primary">
+              <img src="assets/placeholder-4.jpg" alt="Related product 2 alternate" class="product-card__img product-card__img--secondary">
+              <button class="product-card__quick-view" aria-label="Quick view">Quick View</button>
+              <button class="product-card__add-cart" aria-label="Add to cart">Add</button>
+            </div>
+            <div class="product-card__info">
+              <h3><a href="product.html">Printed Saree</a></h3>
+              <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+              <p class="price">₹2,599</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="assets/placeholder-4.jpg" alt="Related product 3" class="product-card__img product-card__img--primary">
+              <img src="assets/placeholder-5.jpg" alt="Related product 3 alternate" class="product-card__img product-card__img--secondary">
+              <button class="product-card__quick-view" aria-label="Quick view">Quick View</button>
+              <button class="product-card__add-cart" aria-label="Add to cart">Add</button>
+            </div>
+            <div class="product-card__info">
+              <h3><a href="product.html">Kids Kurta Set</a></h3>
+              <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+              <p class="price">₹999</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <!-- Size chart modal -->
+    <div class="size-chart-modal">
+      <div class="modal-inner">
+        <button class="modal-close" aria-label="Close size chart">&times;</button>
+        <h3 style="margin-top:0;">Size Chart</h3>
+        <p>Please replace this placeholder with your own size chart. Recommended aspect ratio is 3:4.</p>
+        <img src="assets/placeholder-6.jpg" alt="Size chart example">
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer reuse -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About Us</h4>
+          <p>Saanzh celebrates Indian heritage through modern design. Our pieces are crafted with care and meant to be cherished.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <a href="#">Shipping & Returns</a>
+          <a href="#">FAQs</a>
+          <a href="#">Size Guide</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="collections.html?category=new">New Arrivals</a>
+          <a href="collections.html?category=women">Women</a>
+          <a href="collections.html?category=men">Men</a>
+          <a href="collections.html?category=sale">Sale</a>
+        </div>
+        <div class="footer-col">
+          <h4>Join Our Newsletter</h4>
+          <p>Be the first to know about new collections and exclusive offers.</p>
+          <form class="newsletter" onsubmit="return false;">
+            <input type="email" aria-label="Your email" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Saanzh. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

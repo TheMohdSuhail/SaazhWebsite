@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saanzh | Collections</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Include header from index.html -->
+  <header class="header">
+    <div class="header__left">
+      <a href="index.html" class="header__logo">Saanzh</a>
+    </div>
+    <nav class="header__nav" aria-label="Primary navigation">
+      <ul>
+        <li class="nav__item nav__item--dropdown">
+          <a href="collections.html?category=men">Men</a>
+          <div class="mega-menu">
+            <div>
+              <h4>Men</h4>
+              <a href="collections.html?category=men&sub=kurta">Kurtas</a>
+              <a href="collections.html?category=men&sub=shirts">Shirts</a>
+              <a href="collections.html?category=men&sub=bottoms">Bottoms</a>
+              <a href="collections.html?category=men&sub=accessories">Accessories</a>
+            </div>
+            <div>
+              <h4>Occasion</h4>
+              <a href="collections.html?category=men&sub=casual">Casual</a>
+              <a href="collections.html?category=men&sub=formal">Formal</a>
+              <a href="collections.html?category=men&sub=festive">Festive</a>
+            </div>
+            <div>
+              <h4>Fabric</h4>
+              <a href="#">Cotton</a>
+              <a href="#">Linen</a>
+              <a href="#">Silk</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav__item nav__item--dropdown">
+          <a href="collections.html?category=women">Women</a>
+          <div class="mega-menu">
+            <div>
+              <h4>Women</h4>
+              <a href="collections.html?category=women&sub=saree">Sarees</a>
+              <a href="collections.html?category=women&sub=kurta">Kurtas</a>
+              <a href="collections.html?category=women&sub=lehenga">Lehengas</a>
+              <a href="collections.html?category=women&sub=accessories">Accessories</a>
+            </div>
+            <div>
+              <h4>Occasion</h4>
+              <a href="collections.html?category=women&sub=casual">Casual</a>
+              <a href="collections.html?category=women&sub=formal">Formal</a>
+              <a href="collections.html?category=women&sub=festive">Festive</a>
+            </div>
+            <div>
+              <h4>Fabric</h4>
+              <a href="#">Cotton</a>
+              <a href="#">Linen</a>
+              <a href="#">Silk</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav__item nav__item--dropdown">
+          <a href="collections.html?category=kids">Kids</a>
+          <div class="mega-menu">
+            <div>
+              <h4>Kids</h4>
+              <a href="#">Boys</a>
+              <a href="#">Girls</a>
+              <a href="#">Ethnic Sets</a>
+            </div>
+            <div>
+              <h4>Occasion</h4>
+              <a href="#">Casual</a>
+              <a href="#">Festive</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav__item"><a href="collections.html?category=new">New</a></li>
+        <li class="nav__item"><a href="collections.html?category=sale">Sale</a></li>
+      </ul>
+    </nav>
+    <div class="header__actions">
+      <div class="header__search" role="search">
+        <input type="text" aria-label="Search for products" placeholder="Search products...">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <ul class="search-suggestions" role="listbox"></ul>
+      </div>
+      <a href="#" class="icon-button" aria-label="Wishlist">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C12 21 3 13.5 3 7.5C3 4.5 5.5 3 8 3C10.02 3 12 5 12 5C12 5 13.98 3 16 3C18.5 3 21 4.5 21 7.5C21 13.5 12 21 12 21Z"></path></svg>
+      </a>
+      <a href="cart.html" class="icon-button" aria-label="Shopping cart">
+        <svg aria-hidden="true" class="icon-cart" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h2l.4 2M7 13h14l-1.5 6H7l1.5-6zm2.5-10l.65 3h5.7l1.65-3H9.5z"></path><circle cx="10.5" cy="21" r="1"></circle><circle cx="17.5" cy="21" r="1"></circle></svg>
+        <span class="badge">0</span>
+      </a>
+      <a href="account.html" class="icon-button" aria-label="Account">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5z"></path><path d="M4.24 19c.7-2.8 3.58-5 7.76-5s7.06 2.2 7.76 5"></path></svg>
+      </a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+    <div class="container" style="display: flex; gap: var(--spacing-lg); margin-top: var(--spacing-lg);">
+      <!-- Sidebar filters -->
+      <aside class="filters" aria-label="Filters">
+        <h3>Filters</h3>
+        <!-- Category filter -->
+        <div class="filter-group">
+          <h4>Category</h4>
+          <label><input type="checkbox"> Men</label>
+          <label><input type="checkbox"> Women</label>
+          <label><input type="checkbox"> Kids</label>
+          <label><input type="checkbox"> Accessories</label>
+        </div>
+        <!-- Price range -->
+        <div class="filter-group price-range">
+          <h4>Price Range</h4>
+          <input type="range" min="0" max="5000" value="2500" aria-label="Price range">
+        </div>
+        <!-- Size options -->
+        <div class="filter-group">
+          <h4>Size</h4>
+          <div class="size-options">
+            <input type="checkbox" id="size-s"><label for="size-s">S</label>
+            <input type="checkbox" id="size-m"><label for="size-m">M</label>
+            <input type="checkbox" id="size-l"><label for="size-l">L</label>
+            <input type="checkbox" id="size-xl"><label for="size-xl">XL</label>
+          </div>
+        </div>
+        <!-- Color options -->
+        <div class="filter-group">
+          <h4>Colour</h4>
+          <div class="color-options">
+            <input type="checkbox" id="color-red"><label for="color-red" style="background-color:#d9534f; color:#fff;">Red</label>
+            <input type="checkbox" id="color-green"><label for="color-green" style="background-color:#5cb85c; color:#fff;">Green</label>
+            <input type="checkbox" id="color-blue"><label for="color-blue" style="background-color:#5bc0de; color:#fff;">Blue</label>
+            <input type="checkbox" id="color-black"><label for="color-black" style="background-color:#292b2c; color:#fff;">Black</label>
+          </div>
+        </div>
+        <!-- Fabric types -->
+        <div class="filter-group">
+          <h4>Fabric</h4>
+          <label><input type="checkbox"> Cotton</label>
+          <label><input type="checkbox"> Linen</label>
+          <label><input type="checkbox"> Silk</label>
+          <label><input type="checkbox"> Synthetic</label>
+        </div>
+        <!-- Ratings -->
+        <div class="filter-group">
+          <h4>Rating</h4>
+          <label><input type="checkbox"> 4★ & up</label>
+          <label><input type="checkbox"> 3★ & up</label>
+          <label><input type="checkbox"> 2★ & up</label>
+        </div>
+      </aside>
+      <!-- Main product listing section -->
+      <section style="flex: 1;">
+        <!-- Mobile filter toggle button (hidden on desktop) -->
+        <button class="filter-toggle">Filters</button>
+        <div class="topbar">
+          <span>Showing 8 products</span>
+          <div style="display:flex; gap: var(--spacing-md); align-items:center;">
+            <label for="sort" class="sr-only">Sort by</label>
+            <select id="sort" aria-label="Sort by">
+              <option value="">Sort by</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="newest">Newest Arrivals</option>
+            </select>
+            <div class="view-toggle" role="group" aria-label="View toggle">
+              <button aria-label="Grid view" class="active">&#9634;</button>
+              <button aria-label="List view">&#9635;</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-grid">
+          <!-- Duplicate the product card structure for listing -->
+          <div class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="assets/placeholder-1.jpg" alt="Product 1" class="product-card__img product-card__img--primary">
+              <img src="assets/placeholder-2.jpg" alt="Product 1 alternate view" class="product-card__img product-card__img--secondary">
+              <button class="product-card__quick-view" aria-label="Quick view">Quick View</button>
+              <button class="product-card__add-cart" aria-label="Add to cart">Add</button>
+            </div>
+            <div class="product-card__info">
+              <h3><a href="product.html">Cotton Kurta</a></h3>
+              <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+              <p class="price">₹1,299</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="assets/placeholder-2.jpg" alt="Product 2" class="product-card__img product-card__img--primary">
+              <img src="assets/placeholder-3.jpg" alt="Product 2 alternate view" class="product-card__img product-card__img--secondary">
+              <button class="product-card__quick-view" aria-label="Quick view">Quick View</button>
+              <button class="product-card__add-cart" aria-label="Add to cart">Add</button>
+            </div>
+            <div class="product-card__info">
+              <h3><a href="product.html">Silk Saree</a></h3>
+              <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="price">₹2,999</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="assets/placeholder-3.jpg" alt="Product 3" class="product-card__img product-card__img--primary">
+              <img src="assets/placeholder-4.jpg" alt="Product 3 alternate view" class="product-card__img product-card__img--secondary">
+              <button class="product-card__quick-view" aria-label="Quick view">Quick View</button>
+              <button class="product-card__add-cart" aria-label="Add to cart">Add</button>
+            </div>
+            <div class="product-card__info">
+              <h3><a href="product.html">Linen Shirt</a></h3>
+              <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+              <p class="price">₹1,799</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="assets/placeholder-4.jpg" alt="Product 4" class="product-card__img product-card__img--primary">
+              <img src="assets/placeholder-5.jpg" alt="Product 4 alternate view" class="product-card__img product-card__img--secondary">
+              <button class="product-card__quick-view" aria-label="Quick view">Quick View</button>
+              <button class="product-card__add-cart" aria-label="Add to cart">Add</button>
+            </div>
+            <div class="product-card__info">
+              <h3><a href="product.html">Festive Lehenga</a></h3>
+              <div class="rating">&#9733;&#9733;&#9733;&#9734;&#9734;</div>
+              <p class="price">₹3,499</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="assets/placeholder-5.jpg" alt="Product 5" class="product-card__img product-card__img--primary">
+              <img src="assets/placeholder-6.jpg" alt="Product 5 alternate view" class="product-card__img product-card__img--secondary">
+              <button class="product-card__quick-view" aria-label="Quick view">Quick View</button>
+              <button class="product-card__add-cart" aria-label="Add to cart">Add</button>
+            </div>
+            <div class="product-card__info">
+              <h3><a href="product.html">Handcrafted Bag</a></h3>
+              <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="price">₹799</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__img-wrapper">
+              <img src="assets/placeholder-6.jpg" alt="Product 6" class="product-card__img product-card__img--primary">
+              <img src="assets/placeholder-1.jpg" alt="Product 6 alternate view" class="product-card__img product-card__img--secondary">
+              <button class="product-card__quick-view" aria-label="Quick view">Quick View</button>
+              <button class="product-card__add-cart" aria-label="Add to cart">Add</button>
+            </div>
+            <div class="product-card__info">
+              <h3><a href="product.html">Kids Frock</a></h3>
+              <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+              <p class="price">₹1,099</p>
+            </div>
+          </div>
+          <!-- Additional product cards can be added here -->
+        </div>
+        <p style="text-align:center; margin-top: var(--spacing-lg);">
+          <a href="#" class="btn btn--secondary">Load More</a>
+        </p>
+      </section>
+    </div>
+    <!-- Filter summary / floating bar on mobile -->
+    <div class="filter-summary">
+      <button>View Filters</button>
+    </div>
+  </main>
+
+  <!-- Footer (same as index) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About Us</h4>
+          <p>Saanzh celebrates Indian heritage through modern design. Our pieces are crafted with care and meant to be cherished.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <a href="#">Shipping & Returns</a>
+          <a href="#">FAQs</a>
+          <a href="#">Size Guide</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="collections.html?category=new">New Arrivals</a>
+          <a href="collections.html?category=women">Women</a>
+          <a href="collections.html?category=men">Men</a>
+          <a href="collections.html?category=sale">Sale</a>
+        </div>
+        <div class="footer-col">
+          <h4>Join Our Newsletter</h4>
+          <p>Be the first to know about new collections and exclusive offers.</p>
+          <form class="newsletter" onsubmit="return false;">
+            <input type="email" aria-label="Your email" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Saanzh. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
